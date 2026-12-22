@@ -39,3 +39,10 @@ updates:
     labels:
       - dependencies
       - github-actions
+    groups:
+      github-actions:
+        update-types:
+          - minor
+          - patch
+        patterns:
+          - "*"
